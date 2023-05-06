@@ -28,3 +28,5 @@ timeout: Az idő, amíg a vihar tart. A számodra megfelelő időt számodra be�
 
 Ha nagyobb villámokat szeretnél, akkor a density attribútum értékét növelheted. Minél nagyobb az érték, annál nagyobb és erősebb lesz a villámok mennyisége. Ne felejtsd el, hogy a nagyobb viharok és villámok több erőforrást igényelhetnek a szerveren, ami befolyásolhatja az optimalizáltságot.
 A density értéke csak 0 és 1 közötti tizedes tört lehet, például 0.1, 0.2, 0.3, ..., 0.9, 1.0. Tehát nem lehet 1.5 az értéke. A 1.0 a legmagasabb sűrűségű vihar, ami már nagyon gyakori villámlásokat eredményez.
+
+Ebben a [Példában](https://github.com/Meszi84/DayzServerConfig/blob/master/cfgweather.xml) gyengébb köd, hosszabb tiszta idő, 60% felhösödésnél kezd el esni az eső ami 15 percig tart.
