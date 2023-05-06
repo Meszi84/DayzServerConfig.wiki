@@ -33,7 +33,7 @@ A density értéke csak 0 és 1 közötti tizedes tört lehet, például 0.1, 0.
 Ebben a [Példában](https://github.com/Meszi84/DayzServerConfig/blob/master/cfgweather.xml) gyengébb köd, hosszabb tiszta idő, 60% felhösödésnél kezd el esni az eső ami 15 percig tart.
 
 ## Saját zászló és karpánt
-Készítsünk egy mappát a modunknak legyen ez a <MyMod>
+Készítsünk egy mappát a modunknak legyen ez a **MyMod**
 <MyMod> mappán belül egy **data** mappát hozzunk létre ebben lesznek a képek. (képek 512x256 paa formátumban kell legyenek)
 Irjuk meg a config.cpp
 [Példa](https://github.com/Meszi84/DayzServerConfig/blob/master/CustomFlags_config.cpp)
