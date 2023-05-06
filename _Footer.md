@@ -1,4 +1,5 @@
-# Időjárás
+# Kofig
+## Időjárás
 Az időjárás beállításai a **cfgWeather** konfigurációs fájlban találhatóak. Itt számos beállítási lehetőség közül választhatunk, amelyek befolyásolják az időjárási körülményeket a játékban.
 
 A csapadékmennyiség csökkentéséhez a **Rain** és **Fog** beállításokat kell módosítanunk. A Rain értéke az aktuális eső intenzitását határozza meg, míg a Fog az aktuális köd sűrűségét szabályozza.
@@ -30,3 +31,9 @@ Ha nagyobb villámokat szeretnél, akkor a density attribútum értékét növel
 A density értéke csak 0 és 1 közötti tizedes tört lehet, például 0.1, 0.2, 0.3, ..., 0.9, 1.0. Tehát nem lehet 1.5 az értéke. A 1.0 a legmagasabb sűrűségű vihar, ami már nagyon gyakori villámlásokat eredményez.
 
 Ebben a [Példában](https://github.com/Meszi84/DayzServerConfig/blob/master/cfgweather.xml) gyengébb köd, hosszabb tiszta idő, 60% felhösödésnél kezd el esni az eső ami 15 percig tart.
+
+## Saját zászló és karpánt
+Készítsünk egy mappát a modunknak legyen ez a <MyMod>
+<MyMod> mappán belül egy **data** mappát hozzunk létre ebben lesznek a képek. (képek 512x256 paa formátumban kell legyenek)
+Irjuk meg a config.cpp
+[Példa](https://github.com/Meszi84/DayzServerConfig/blob/master/CustomFlags_config.cpp)
